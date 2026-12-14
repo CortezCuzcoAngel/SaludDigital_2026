@@ -34,3 +34,7 @@ Se generan 100000 registros simulados en `data/pacientes.csv`, con valores nulos
 - Se rellenan valores nulos (mediana en edad y monto, "Desconocido" en texto).
 - Se formatean las fechas y se validan los tipos de datos.
 - Resultado: `database/pacientes_clean.csv`.
+
+## Fase 5 - Carga en MongoDB
+
+Los datos limpios se cargan en la base `SaludDigital_2026`, colección `pacientes`, en MongoDB local y en MongoDB Atlas (la cadena de conexión se guarda en un archivo `.env` que no se sube a GitHub)
