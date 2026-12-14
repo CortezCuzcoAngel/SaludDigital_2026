@@ -23,3 +23,14 @@ Con `os` y `pathlib` se crean las carpetas del proyecto.
 ## Fase 2 - Esquema base
 
 Se genera `data/base.csv` con las columnas: id_paciente, nombre, edad, sexo, distrito, servicio, fecha_atencion y monto.
+
+## Fase 3 - Generación de datos aleatorios
+
+Se generan 100000 registros simulados en `data/pacientes.csv`, con valores nulos, "NA", duplicados y datos inválidos.
+
+## Fase 4 - ETL (limpieza)
+
+- Se eliminan duplicados.
+- Se rellenan valores nulos (mediana en edad y monto, "Desconocido" en texto).
+- Se formatean las fechas y se validan los tipos de datos.
+- Resultado: `database/pacientes_clean.csv`.
