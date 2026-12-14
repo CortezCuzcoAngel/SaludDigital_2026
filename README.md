@@ -4,5 +4,22 @@ Análisis de pacientes y servicios de un centro médico usando Python, MongoDB, 
 
 ## Autor
 
-Luis Angel Cortez
+Luis Angel Cortez Cuzco
 Fecha: 14.12.2026
+
+## Estructura del proyecto
+
+- `data/`: archivos CSV generados (`base.csv`, `pacientes.csv`).
+- `database/`: datos limpios (`pacientes_clean.csv`).
+- `reports/`: gráficos y reporte final.
+- `ci/`: capturas de Jenkins.
+- `git/`: capturas de los commits.
+- `scripts/`: notebooks de cada fase.
+
+## Fase 1 - Creación de carpetas
+
+Con `os` y `pathlib` se crean las carpetas del proyecto.
+
+## Fase 2 - Esquema base
+
+Se genera `data/base.csv` con las columnas: id_paciente, nombre, edad, sexo, distrito, servicio, fecha_atencion y monto.
