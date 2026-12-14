@@ -1,8 +1,4 @@
 # 🏦 Proyecto Big Data – Análisis de Pacientes, MongoDB y GitHub
-## 📘 Descripción General
-
-El proyecto simula un caso real del sector Salud, desde la creación y depuración de datos, hasta su almacenamiento en una base de datos NoSQL y visualización analítica, aplicando buenas prácticas de versionamiento con GitHub e integración continua con Jenkins.
-# 🏥 Proyecto Big Data – Análisis de Pacientes, MongoDB y GitHub
 
 ## 📘 Descripción general
 Proyecto del Centro Médico Bienestar 2026. Simula un caso real del sector salud: desde la creación y depuración de datos hasta su almacenamiento en MongoDB (NoSQL) y su visualización, con control de versiones en GitHub e integración continua con Jenkins.
