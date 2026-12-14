@@ -38,3 +38,23 @@ Se generan 100000 registros simulados en `data/pacientes.csv`, con valores nulos
 ## Fase 5 - Carga en MongoDB
 
 Los datos limpios se cargan en la base `SaludDigital_2026`, colección `pacientes`, en MongoDB local y en MongoDB Atlas (la cadena de conexión se guarda en un archivo `.env` que no se sube a GitHub)
+
+## Fase 6 - Visualización
+
+Con pandas y matplotlib se generan en `reports/`:
+
+- Gráfico de barras: pacientes atendidos por servicio.
+- Gráfico circular: distribución por sexo.
+- Histograma: distribución de edades.
+- Reporte tabular: promedio de montos por distrito.
+
+## Integración continua
+
+Jenkins descarga el repositorio desde GitHub en cada cambio (job `SaludDigital_2026`). Las capturas están en `ci/`.
+
+## Conclusiones
+
+- Los servicios con más pacientes muestran dónde reforzar la atención.
+- La distribución por sexo y por edad ayuda a planificar los servicios.
+- El monto promedio por distrito permite comparar el gasto entre zonas.
+- La limpieza ETL (duplicados, nulos y fechas) fue necesaria antes de analizar.
