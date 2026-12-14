@@ -50,5 +50,5 @@ SaludDigital_2026/
 
 ```bash
 Proyecto desarrollado aplicando conceptos de Big Data, Vs Code, Python, MongoDB y Jenkins.
-Jaime Luis Angel Cortez Cuzco
+Luis Angel Cortez Cuzco
 Fecha: 14.12.2026
