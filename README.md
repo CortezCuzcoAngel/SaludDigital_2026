@@ -1,59 +1,54 @@
-# Proyecto Big Data - Centro Médico Bienestar 2026
+# 🏦 Proyecto Big Data – Análisis de Pacientes, MongoDB y GitHub
+## 📘 Descripción General
 
-Análisis de pacientes y servicios de un centro médico usando Python, MongoDB, GitHub y Jenkins.
+El proyecto simula un caso real del sector Salud, desde la creación y depuración de datos, hasta su almacenamiento en una base de datos NoSQL y visualización analítica, aplicando buenas prácticas de versionamiento con GitHub e integración continua con Jenkins.
 
-## Autor
+## 🗂️ Estructura del Proyecto
 
-Luis Angel Cortez Cuzco
+```bash
+SaludDigital_2026/
+│
+├── data/
+│   └── pacientes.csv
+│   └── base.csv
+│
+├── database/
+│   └── pacientes_clean.csv
+│
+├── reports/
+│   └── pacientes_atendidos_por_servicio.png
+│   └── distribución_por_sexo.png
+│   └── distribución_de_edades.png
+│   └── promedio_de_montos_por_distrito.png
+│
+├── ci/
+│   └── job_jenkins1.png
+│   └── job_jenkins2.png
+│   └── job_jenkins3.png
+│   └── job_jenkins4.png
+│   └── job_jenkins5.png
+│
+├── git/
+│   └── 1er_commit.png
+│   └── 2do_commit.png
+│   └── 3er_commit.png
+│   └── 4to_commit.png
+│   └── 5to_commit.png
+│   └── 6to_commit.png
+│
+├── scripts/
+│   └── 1_Crear_Carpetas.ipynb
+│   └── 2_Crear_Estructura.ipynb
+│   └── 3_Generar_Data_Turismo.ipynb
+│   └── 4_Proceso_ETL.ipynb
+│   └── 5_Loading_MongoDB.ipynb
+│   └── 6_Reportes.ipynb
+│
+├── README.md
+```
+## 👨‍🏫 Autor
+
+```bash
+Proyecto desarrollado aplicando conceptos de Big Data, Vs Code, Python, MongoDB y Jenkins.
+Jaime Luis Angel Cortez Cuzco
 Fecha: 14.12.2026
-
-## Estructura del proyecto
-
-- `data/`: archivos CSV generados (`base.csv`, `pacientes.csv`).
-- `database/`: datos limpios (`pacientes_clean.csv`).
-- `reports/`: gráficos y reporte final.
-- `ci/`: capturas de Jenkins.
-- `git/`: capturas de los commits.
-- `scripts/`: notebooks de cada fase.
-
-## Fase 1 - Creación de carpetas
-
-Con `os` y `pathlib` se crean las carpetas del proyecto.
-
-## Fase 2 - Esquema base
-
-Se genera `data/base.csv` con las columnas: id_paciente, nombre, edad, sexo, distrito, servicio, fecha_atencion y monto.
-
-## Fase 3 - Generación de datos aleatorios
-
-Se generan 100000 registros simulados en `data/pacientes.csv`, con valores nulos, "NA", duplicados y datos inválidos.
-
-## Fase 4 - ETL (limpieza)
-
-- Se eliminan duplicados.
-- Se rellenan valores nulos (mediana en edad y monto, "Desconocido" en texto).
-- Se formatean las fechas y se validan los tipos de datos.
-- Resultado: `database/pacientes_clean.csv`.
-
-## Fase 5 - Carga en MongoDB
-Los datos limpios se cargan en la base `SaludDigital_2026`, colección `pacientes`, en MongoDB local y en MongoDB Atlas (la cadena de conexión se guarda en un archivo `.env` que no se sube a GitHub; ver `.env.example`).
-
-## Fase 6 - Visualización
-
-Con pandas y matplotlib se generan en `reports/`:
-
-- Gráfico de barras: pacientes atendidos por servicio.
-- Gráfico circular: distribución por sexo.
-- Histograma: distribución de edades.
-- Reporte tabular: promedio de montos por distrito.
-
-## Integración continua
-
-Jenkins descarga el repositorio desde GitHub en cada cambio (job `SaludDigital_2026`). Las capturas están en `ci/`.
-
-## Conclusiones
-
-- Los servicios con más pacientes muestran dónde reforzar la atención.
-- La distribución por sexo y por edad ayuda a planificar los servicios.
-- El monto promedio por distrito permite comparar el gasto entre zonas.
-- La limpieza ETL (duplicados, nulos y fechas) fue necesaria antes de analizar.
