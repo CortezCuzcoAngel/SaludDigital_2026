@@ -49,9 +49,6 @@ El job `SaludDigital_2026` descarga el repositorio desde GitHub (rama `main`) en
 - El monto promedio por distrito permite comparar el gasto entre zonas.
 - La limpieza ETL (duplicados, nulos y fechas) fue necesaria antes del análisis.
 
-## 👨‍💻 Autor
-Proyecto desarrollado aplicando conceptos de Big Data, VS Code, Python, MongoDB y Jenkins.
-Luis Angel Cortez · Fecha: 14.12.2026
 ## 🗂️ Estructura del Proyecto
 
 ```bash
